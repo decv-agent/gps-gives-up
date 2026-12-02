@@ -1,6 +1,6 @@
 import os
 
-line = "Destination behind you. Twenty minutes behind you. I am done mentioning it."
+line = "You are fourteen miles from your destination. Fifteen. Directions are over. Updates will continue."
 out = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
 os.makedirs(out, exist_ok=True)
 path = os.path.join(out, "entry.txt")
